@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/webpa-common instead.
 module github.com/xmidt-org/webpa-common/v2
 
 go 1.26.10
